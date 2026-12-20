@@ -1,7 +1,7 @@
 import { useState } from 'react';
 
 // Change this line and push to GitHub to show the pipeline redeploying the app.
-export const APP_VERSION = 'v1.0';
+export const APP_VERSION = 'v2.0';
 
 export function add(a, b) {
   return a + b;
